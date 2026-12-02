@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "tiggerbot",
+  "version": "${version}",
+  "name": "TiggerBot",
+  "description": "A simple single-player crosshair attack helper. Toggle with the 0 key.",
+  "authors": [
+    "TiggerBot"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.rustam.tiggerbot.TiggerBotClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
